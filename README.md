@@ -59,3 +59,5 @@ La solución implementa una función asíncrona que optimiza el rendimiento del 
 **4. Evaluación de Condicionales Asíncronas:** Mediante una estructura de control limpia (`if...else if...else`), se evalúan las relaciones matemáticas de las variables resultantes para resolver la promesa con el mensaje string correspondiente.
 
 # 📷 Captura Tests
+
+![Unit Tests Passing](assets/tests.png)
