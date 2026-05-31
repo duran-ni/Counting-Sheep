@@ -1,0 +1,23 @@
+{
+  "name": "counting-sheep-wolves",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duran-ni/Counting-Sheep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/duran-ni/Counting-Sheep/issues"
+  },
+  "homepage": "https://github.com/duran-ni/Counting-Sheep#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "vitest": "^4.1.7"
+  }
+}
